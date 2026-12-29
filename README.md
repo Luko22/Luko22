@@ -8,7 +8,8 @@
   with strong hearts full, 
   our souls ignite, 
   when all seems lost in the war of light, 
-  look to the stars— for hope burns bright.
+  look to the stars 
+  for hope burns bright.
   (Unless you code in C++)
 </p>
 
